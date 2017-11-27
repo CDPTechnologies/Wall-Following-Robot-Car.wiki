@@ -1,7 +1,15 @@
-![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)  
+![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)
 
-# Introduction  
+Note: this page is work in progress. Full tutorial will be uploaded in coming weeks.
 
-This is the source code for the robot displayed by CDP Technologies in Robotex 2017.
+# Introduction
 
-Video: https://photos.app.goo.gl/Gn4Ap4aQLN0razH03
+This is the source project for the robot displayed by CDP Technologies in Robotex 2017.
+
+Video of the Robot: https://photos.app.goo.gl/Gn4Ap4aQLN0razH03
+
+See other pages of this wiki for more information.
+
+## Prerequisites
+
+This guide presumes some experience with [CDP Studio](http://cdpstudio.com/home-edition). For new users it is recommended to watch the video of creating [Raspberry LED Blinker](https://www.youtube.com/watch?v=4SVZ68sQz5UcwudKumlMAdHcxpSubDBXS67&index=6) to get general idea how to use Studio and GPIO integration.
