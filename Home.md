@@ -4,4 +4,4 @@
 
 This is the source code for the robot displayed by CDP Technologies in Robotex 2017.
 
-Video: https://photos.app.goo.gl/WfOtnzvgOKycjGLI2 
+Video: https://photos.app.goo.gl/Gn4Ap4aQLN0razH03
