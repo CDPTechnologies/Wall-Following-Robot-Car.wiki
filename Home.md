@@ -6,7 +6,7 @@ Note: this page is work in progress. Full tutorial will be uploaded in coming we
 
 This is the source project for the robot displayed by CDP Technologies in Robotex 2017.
 
-Video of the Robot: https://photos.app.goo.gl/Gn4Ap4aQLN0razH03
+Video of the Robot: https://youtu.be/tGHpxXnKX6Q
 
 See other pages of this wiki for more information.
 
