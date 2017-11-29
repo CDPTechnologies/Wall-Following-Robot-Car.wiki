@@ -8,7 +8,7 @@ MoverDemo system contains one application - MoverDemoApp.
 
 ### MoverDemoApp
 
-Main application of the project. Inside the application you will following components:
+Main application of the project. Inside the application you will find following components:
 
 * CDP - core components of CDP Framework. No need to modify them.
 * GPIOServer - controls Raspberry GPIO pins. Here must set into which GPIO pins the motors and power button are connected to.
